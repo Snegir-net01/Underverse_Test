@@ -8,7 +8,7 @@ using Underverse_Test.Contents.Buffs.MinionBuff;
 using Underverse_Test.Contents.Common;
 using Underverse_Test.Contents.Items;
 using static Terraria.ModLoader.PlayerDrawLayer;
-
+//ПРОВЕРКА
 
 namespace Underverse_Test.Contents.Projectiles.Minions
 {
