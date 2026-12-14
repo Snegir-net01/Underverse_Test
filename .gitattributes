@@ -1,0 +1,9 @@
+* text=auto
+
+*.png binary
+*.jpg binary
+*.psd binary
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.tmod binary

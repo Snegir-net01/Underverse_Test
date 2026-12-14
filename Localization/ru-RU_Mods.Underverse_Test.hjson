@@ -1,0 +1,30 @@
+Items: {
+	small_bone: {
+		DisplayName: маленькая косточка
+		Tooltip:
+			'''
+			[c/1118ff1:Маленькая кость]
+			[c/8b00ff:Накладывает карму]
+			'''
+	}
+
+	GasterBlasterSummonWeapon: {
+		// DisplayName: Gaster Blaster Summon Weapon
+		// Tooltip: ""
+	}
+}
+
+Buffs: {
+	GasterMinionBuff: {
+		// DisplayName: Gaster Minion Buff
+		// Description: Mods.Underverse_Test.Buffs.GasterMinionBuff.Description
+	}
+}
+
+Projectiles: {
+	// Gaster_blaster_summon.DisplayName: Gaster_blaster_summon
+	// GasterLaser.DisplayName: Gaster Laser
+	// OLDGasterLaser.DisplayName: O L D Gaster Laser
+}
+
+// Keybinds.Debug.DisplayName: Debug

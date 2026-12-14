@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userprefs
+
+# tModLoader / .NET build output
+bin/
+obj/
+*.tmod
+
+# Временные и резервные файлы
+*~
+*.bak
+*.tmp
+*.swp
